@@ -1,14 +1,8 @@
+#### Update 12/24/2026 ####
+
+The lean formalization was finished in November. That version is available in this repository as YM4_Lean. We will post updated versions of the lean (including strengthened results) in another repository: [link](https://github.com/ethanwsussman/QFT/tree/main).
+
 **Disclaimer** *This repository contains work-in-progress, written largely by LLM. Its content has not been satisfactorily vetted. All claims should be understood as tentative, pending verification.* Novel mathematical ideas should be attributed to Claude, under the guidance of one of us [LA]. Older mathematical ideas may not be attributed properly now, but should be in due course.
-
-#### Update ####
-In light of OpenAI's recent announcement to have constructed YM4, this update serves to clarify that we will continue working. Arguably it is now all the more important to have an "open-source" alternative to OpenAI's construction, one that we can work on and understand together. 
-
-#### Current project status ####
-- QED3: Current manuscript, 242 pages (QED3/QED3.pdf). Total slop, 4007 pages. Closed slop, 4007 pages.
-- YM3: Current manuscripts, 857 + 1201 pages (YM3_I.pdf + YM3_II.pdf). Total slop, ~30k. Closed slop, ~30k. Note: page count includes further investigations of the theory beyond existence.
-- YM4: Current manuscript, unfinished. Total slop, ~61k pages. Closed slop, ~30k pages.
-
-Closed slop is the slop that has been refereed and frozen. For QED3, the current manuscript should be roughly the length of a human-written version. For YM3, which has undergone less deslopification, the final count should be less.
 
 ## This project ##
 We are attempting to induce LLMs to develop, push, and extend Balaban's program to construct Yang--Mills_4 (YM4) and other quantum gauge theories. This repository contains LLM-written documents at various stages of polish, including slop containing a prospective construction of YM4. That construction must be elaborated and checked. We are working on it. [ES: I believe it is more likely than not that the slop is mostly correct and can be elaborated to our satisfaction. I urge caution.]
